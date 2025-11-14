@@ -1,0 +1,140 @@
+.caja {
+    background-color: cyan;
+    min-width: 600px;
+    height: 600px;
+}
+
+.caja-adentro {
+    background-color: #a408d4;
+    width: 100%;
+    height: 300px;
+}
+
+ol, ul {
+    font-size: 40px;
+}
+
+ul {
+    list-style-type: circle;
+}
+
+ol {
+    list-style: inside lower-alpha;
+}
+
+.imagen {
+    width: 600px;
+    height: 400px;
+    opacity: 0.5;
+}
+
+.caja-borde {
+    background-color: teal;
+    width: 400px;
+    height: 200px;
+    border:#a408d4 10px solid;
+    border-radius: 25px;
+
+}
+
+.titulo {
+    font-size: 40px;
+    text-align: center;
+    text-decoration: underline;
+    font-family: 'Arial Black', sans-serif;
+}
+
+#titulo {
+    color: rgb(0, 152, 163);
+}
+
+div p {
+    color: rgb(36, 0, 243);
+    font-size: 30px;
+}
+
+div .parrafo {
+    color: rgb(243, 0, 216);
+    font-size: 25px;
+}
+
+h2 + h3 {
+    color: rgb(0, 255, 55);
+}
+
+h3 ~ h1 {
+    text-decoration: underline;
+}
+
+a:link {
+    font-size: 30px;
+    color: green;
+}
+
+a:visited {
+    font-size: 30px;
+    color: red;
+}
+
+a:hover {
+    font-size: 30px;
+    color: orange;
+}
+
+a:active {
+    font-size: 30px;
+    color: purple;
+}
+
+.estructural {
+    color: deeppink;
+    list-style: none;
+}
+
+.estructural li:first-child {
+    color: darkblue;
+}
+
+.estructural li:last-child {
+    color: greenyellow;
+}
+
+.estructural li:nth-child(4) {
+    color: rgb(194, 116, 0);
+}
+
+.pseudoelemento::first-line {
+    font-size: 80px;
+    color: brown;
+}
+
+.unidades {
+    background-color: aquamarine;
+    font-size: 40px;
+    width: 500px;
+}
+
+.pixel {
+    background-color: salmon;
+    width: 200px;
+}
+
+.em {
+    background-color: rgb(114, 162, 250);
+    width: 6em;
+}
+
+.rem {
+    background-color: rgb(250, 114, 248);
+    width: 8rem;
+}
+
+.vw {
+    background-color: rgb(12, 140, 36);
+    width: 50vw;
+}
+
+.vh {
+    background-color: rgb(239, 36, 90);
+    height: 50vh;
+}
